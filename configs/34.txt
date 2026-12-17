@@ -1,7 +1,5 @@
 # 源 / Source: 34 · 白名单 SNI / White-list SNI
-# 类型 / Kind: 短名单 / short — 全量 / all (3 nodes), 上限 / cap 300
+# 类型 / Kind: 短名单 / short — 全量 / all (1 nodes), 上限 / cap 300
 # 上游 / Upstream: https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-SNI-RU-all.txt
 # 说明 / Note: 自动聚合的公开订阅，非本项目提供的服务器 / auto-aggregated public list; servers are not ours
-vless://ce8faf30-b1d6-4a53-95a0-8520dc609db3@85.208.69.43:33055?encryption=none&security=reality&sni=yandex.ru&pbk=1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo&sid=77&type=xhttp&path=%2F&host=85.208.69.43&mode=auto&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%AD%20%F0%9F%87%AB%F0%9F%87%B7%20%7C%20%5BSNI-RU%5D%20yandex.ru
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=vk.com#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%5BSNI-RU%5D%20vk.com
-hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443/?insecure=1&sni=vk.com#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%5BSNI-RU%5D%20vk.com
+vless://974a70ac-360a-40c6-b785-f9c6481b6a3a@216.203.21.116:443?type=tcp&security=reality&flow=xtls-rprx-vision&pbk=QaEaprWFwx75gnmsjbDylPx7RuyqLwJPhUIgxYy5_mQ&sid=2b2e1c9e8b2ba18c&sni=stats.vk-portal.net&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5BSNI-RU%5D%20stats.vk-portal.net
