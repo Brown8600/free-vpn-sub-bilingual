@@ -3,16 +3,16 @@
   "max_short": 300,
   "sample_div": 4,
   "totals": {
-    "short": 2596,
-    "full": 3626
+    "short": 2411,
+    "full": 3271
   },
   "sources": [
     { "id": "27", "name_zh": "SS+All 黑名单", "name_en": "SS+All (black list)", "group": "igareck", "short": 300, "full": 0, "status": "ok" },
-    { "id": "28", "name_zh": "VLESS 全量黑名单", "name_en": "VLESS full (black list)", "group": "igareck", "short": 162, "full": 162, "status": "ok" },
-    { "id": "29", "name_zh": "VLESS 150 黑名单", "name_en": "VLESS 150 (black list)", "group": "igareck", "short": 86, "full": 0, "status": "ok" },
-    { "id": "30", "name_zh": "白名单 Reality 移动 1", "name_en": "White-list Reality mobile 1", "group": "igareck", "short": 10, "full": 0, "status": "ok" },
-    { "id": "31", "name_zh": "SS 弱 DPI 黑名单", "name_en": "SS weak-DPI (black list)", "group": "igareck", "short": 2, "full": 0, "status": "ok" },
-    { "id": "32", "name_zh": "白名单 CIDR 全量", "name_en": "White-list CIDR (all)", "group": "igareck", "short": 12, "full": 12, "status": "ok" },
+    { "id": "28", "name_zh": "VLESS 全量黑名单", "name_en": "VLESS full (black list)", "group": "igareck", "short": 141, "full": 141, "status": "ok" },
+    { "id": "29", "name_zh": "VLESS 150 黑名单", "name_en": "VLESS 150 (black list)", "group": "igareck", "short": 80, "full": 0, "status": "ok" },
+    { "id": "30", "name_zh": "白名单 Reality 移动 1", "name_en": "White-list Reality mobile 1", "group": "igareck", "short": 7, "full": 0, "status": "ok" },
+    { "id": "31", "name_zh": "SS 弱 DPI 黑名单", "name_en": "SS weak-DPI (black list)", "group": "igareck", "short": 2, "full": 0, "status": "empty_kept" },
+    { "id": "32", "name_zh": "白名单 CIDR 全量", "name_en": "White-list CIDR (all)", "group": "igareck", "short": 9, "full": 9, "status": "ok" },
     { "id": "33", "name_zh": "白名单 CIDR 已校验", "name_en": "White-list CIDR (checked)", "group": "igareck", "short": 5, "full": 5, "status": "ok" },
     { "id": "34", "name_zh": "白名单 SNI", "name_en": "White-list SNI", "group": "igareck", "short": 1, "full": 0, "status": "empty_kept" },
     { "id": "6", "name_zh": "openproxylist", "name_en": "openproxylist", "group": "goida", "short": 150, "full": 0, "status": "ok" },
@@ -24,6 +24,6 @@
     { "id": "24", "name_zh": "STRUGOV", "name_en": "STRUGOV", "group": "goida", "short": 300, "full": 0, "status": "ok" },
     { "id": "25", "name_zh": "V2RayConfig", "name_en": "V2RayConfig", "group": "goida", "short": 196, "full": 0, "status": "ok" },
     { "id": "9", "name_zh": "telegram-v2ray-configs", "name_en": "telegram-v2ray-configs", "group": "goida", "short": 190, "full": 0, "status": "ok" },
-    { "id": "23", "name_zh": "Xray", "name_en": "Xray", "group": "goida", "short": 300, "full": 0, "status": "ok" }
+    { "id": "23", "name_zh": "Xray", "name_en": "Xray", "group": "goida", "short": 162, "full": 0, "status": "ok" }
   ]
 }
