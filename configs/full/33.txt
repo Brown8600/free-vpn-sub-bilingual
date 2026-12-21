@@ -1,6 +1,5 @@
 # 源 / Source: 33 · 白名单 CIDR 已校验 / White-list CIDR (checked)
-# 类型 / Kind: 完整名单 / full — 全部 2 条 / all 2 nodes（客户端可能卡顿 / may lag the client）
+# 类型 / Kind: 完整名单 / full — 全部 1 条 / all 1 nodes（客户端可能卡顿 / may lag the client）
 # 上游 / Upstream: https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-checked.txt
 # 说明 / Note: 自动聚合的公开订阅，非本项目提供的服务器 / auto-aggregated public list; servers are not ours
-vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws&fp=chrome#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5B%2ACIDR%5D%20VK
-vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&sni=smallyak.com&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fevents&host=smallyak.com&fp=qq#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
+vless://7915d574-e8c1-4ad0-94b4-e334d971e056@cdn38992.whitenw.net:16667?type=tcp&security=reality&sni=passport.yandex.ru&pbk=zVr5EvZqBKj7Zkerqpz03onhCH0Txk9xxK_mrZg_3H8&sid=2fb04bfd9451330c&spx=%2F&flow=xtls-rprx-vision&fp=android#%F0%9F%87%A7%F0%9F%87%B7%20Brazil%20%7C%20%5B%2ACIDR%5D%20VK
