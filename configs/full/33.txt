@@ -2,4 +2,4 @@
 # 类型 / Kind: 完整名单 / full — 全部 1 条 / all 1 nodes（客户端可能卡顿 / may lag the client）
 # 上游 / Upstream: https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-checked.txt
 # 说明 / Note: 自动聚合的公开订阅，非本项目提供的服务器 / auto-aggregated public list; servers are not ours
-vless://8ebff5e8-9826-4d9a-874e-8c72277cbbe1@sub-edge-08-1g.xrent.cloud:10488?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ligastavok.ru&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&spx=%2F&fp=android#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AA%F0%9F%87%AA%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5B%2ACIDR%5D%20VK
+vless://dd3bc619-0564-4a11-841f-110bf1473977@185.86.145.83:9444?flow=xtls-rprx-vision&security=reality&sni=res.cdnguard.org&pbk=zoQ5Lz62_sEMvHJywCYjYpunMOlGG1rf_jL81iCbwQk&sid=413da1312ccce8fb&fp=android#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D%20VK
