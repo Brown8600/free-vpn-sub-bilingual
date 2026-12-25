@@ -2,4 +2,4 @@
 # 类型 / Kind: 短名单 / short — 全量 / all (1 nodes), 上限 / cap 300
 # 上游 / Upstream: https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-checked.txt
 # 说明 / Note: 自动聚合的公开订阅，非本项目提供的服务器 / auto-aggregated public list; servers are not ours
-vless://50957a74-9a09-472a-bb65-44a15e25c7e6@89.208.84.48:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=fi.plenka-archive.com&pbk=sKkcIzk2YYd1POxWpuPoDxYHtkn2cOfj3dpibmG8FFE&sid=d9acffe686dcc63c&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B%2ACIDR%5D%20VK
+vless://8ebff5e8-9826-4d9a-874e-8c72277cbbe1@sub-edge-08-1g.xrent.cloud:10488?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ligastavok.ru&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&spx=%2F&fp=android#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AA%F0%9F%87%AA%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5B%2ACIDR%5D%20VK
