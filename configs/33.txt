@@ -1,6 +1,5 @@
 # 源 / Source: 33 · 白名单 CIDR 已校验 / White-list CIDR (checked)
-# 类型 / Kind: 短名单 / short — 全量 / all (2 nodes), 上限 / cap 300
+# 类型 / Kind: 短名单 / short — 全量 / all (1 nodes), 上限 / cap 300
 # 上游 / Upstream: https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-checked.txt
 # 说明 / Note: 自动聚合的公开订阅，非本项目提供的服务器 / auto-aggregated public list; servers are not ours
-vless://ba7c789f-cb86-474a-a765-d3fc1465faf9@213.219.212.164:80?flow=xtls-rprx-vision&security=tls&sni=de.drom-buy.help&alpn=h2%2Chttp%2F1.1&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A7%F0%9F%87%A9%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%5B%2ACIDR%5D%20VK
-vless://953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc@217.16.29.65:10443?path=%2Fmediansk&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=web.max.vapery.ru&type=ws&allowInsecure=0&sni=web.max.vapery.ru&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%B3%F0%9F%87%B4%20%7C%20%5B%2ACIDR%5D%20VK
+vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@83.166.234.26:443?flow=xtls-rprx-vision&security=reality&sni=jijka.belka.tv&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&sid=a9dc98a7dc87a7dc&fp=android#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D%20VK
