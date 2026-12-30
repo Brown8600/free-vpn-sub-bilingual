@@ -2,4 +2,4 @@
 # 类型 / Kind: 短名单 / short — 全量 / all (1 nodes), 上限 / cap 300
 # 上游 / Upstream: https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-SNI-RU-all.txt
 # 说明 / Note: 自动聚合的公开订阅，非本项目提供的服务器 / auto-aggregated public list; servers are not ours
-vless://67f34ab2-5c3f-4bd8-a9b2-f7f6633338a6@152.228.123.131:9443?security=reality&sni=eh.vk.com&pbk=wKWPKUfELxWbpLht0LS9I28ncKuvUZIA2gLvOc1felQ&sid=37ee51464b9f3425&type=xhttp&path=%2Fru-de&mode=packet-up&fp=edge#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%5BSNI-RU%5D%20eh.vk.com
+vless://7fe96d39-d98a-4bd1-9e40-8b37b721e09f@bs.u1.1tut1.click:443?type=grpc&security=reality&encryption=none&sni=id.vk.com&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&serviceName=vless-grpc-reality&mode=gun&fp=edge#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%F0%9F%8C%90%20%7C%20%5BSNI-RU%5D%20id.vk.com
